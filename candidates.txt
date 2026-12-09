@@ -1,0 +1,23 @@
+# ETH Tomorrow — candidates (gate: 1-240 chars, 1-2 sentences, direction + catalyst + exact invalidation)
+# Levels grounded 9 Dec 2026 (CoinGecko): ETH $1,430.46, 24h -0.83%, low $1,407.66, high $1,463.90.
+
+E1 (127) WINNER — ETH drops tomorrow: sellers rejected $1,464 and follow-through breaks yesterday's $1,408 low. Wrong if ETH closes above $1,464.
+E2 (118) — ETH falls to $1,380 tomorrow as the $1,464 rejection extends and $1,408 gives way. Invalid if ETH closes above $1,464.
+E3 (123) — ETH bounces tomorrow: $1,408 held twice and dip buyers step in ahead of the weekly close. Wrong if ETH closes below $1,408.
+E4 (109) — ETH slides tomorrow: momentum is down 0.8% and a break of $1,408 opens $1,380. Wrong on a close above $1,450.
+E5 (112) — ETH rallies tomorrow: the $1,408 low holds, shorts cover into the $1,464 high. Wrong if ETH closes below $1,408.
+E6 (121) RUNNER-UP — ETH drops tomorrow as post-$1,464 rejection selling breaks $1,408 and triggers stops. Invalid if ETH closes above $1,464.
+E7 (115) — ETH grinds lower tomorrow: every bounce sells off under $1,450 and $1,408 breaks. Wrong if ETH closes above $1,464.
+E8 (104) — ETH falls tomorrow: the $1,464 double-top caps it and $1,408 fails. Wrong on a daily close above $1,464.
+
+# Duel ladder (pairwise vs judge rubric, order-swapped self-duel):
+# E1 > E6 — one clean checkable catalyst vs a second unverifiable mechanism ("triggers stops") piled on.
+# E1 > E2 — E2 invents an ungrounded $1,380 target; E1 adds no claim beyond the two named levels.
+# E1 > E3 — E3's catalyst ("dip buyers step in") is an intention, not a checkable event; E1's catalyst is two price events.
+# E1 > E4 — E4's $1,450 invalidation is arbitrary mid-range; it does not prove the call wrong.
+# E1 > E5 — E5's catalyst ("shorts cover") is unverifiable intent; E1's is observable price action.
+# E1 > E7 — E7 repeats the arbitrary $1,450 and "every bounce sells off" is vague.
+# E1 > E8 — E8 calls one intraday high a "double-top": a stretch, less verifiable than a plain rejection.
+# Winner rationale: E1 is the only candidate whose catalyst (rejection at $1,464 + break of $1,408) is fully
+# checkable from the tape, whose invalidation ($1,464 close) is the same level as the catalyst, and which
+# hedges nothing and invents no target.
